@@ -9,7 +9,11 @@ restore() {
     rm -f /tmp/epframebuffer.lock
     systemctl start xochitl
 }
-trap restore EXIT INT TERM
+# Under the Remagic Home session host (REMAGIC_SESSION=1), xochitl is already
+# stopped and the session owns its restore — skip our own stop/restart.
+if [ -z "${REMAGIC_SESSION:-}" ]; then
+    trap restore EXIT INT TERM
+fi
 
 # Resolve our own install directory so the bundle works wherever it lives
 # (e.g. /home/root/xovi/exthome/appload/riddle/ when installed via AppLoad).
@@ -24,9 +28,11 @@ if [ -f "$HERE/oracle.env" ]; then
     set -a; . "$HERE/oracle.env"; set +a
 fi
 
-systemctl stop xochitl
+if [ -z "${REMAGIC_SESSION:-}" ]; then
+    systemctl stop xochitl
+fi
 rm -f /tmp/epframebuffer.lock      # stale EPD lock blocks the engine
-sleep 1
+[ -z "${REMAGIC_SESSION:-}" ] && sleep 1
 
 cd "$HERE"
 # libquill.so ships in this bundle; libqsgepaper.so (reMarkable's proprietary
