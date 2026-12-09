@@ -250,3 +250,16 @@ Images are built automatically by GitHub Actions.
 Pin tag to avoid unexpected breaking updates.
 ## 📄 License
 MIT
+
+
+---
+
+Crafted with ❤️ by the Plinneapeat/riddle team.
+
+If this project helps you, please give it a ⭐ — it means a lot!
+
+[![Follow](https://img.shields.io/badge/follow-Plinneapeat-blue?style=social&logo=github)](https://github.com/Plinneapeat)
+[![Twitter](https://img.shields.io/twitter/follow/Plinneapeat?style=social)](https://twitter.com/Plinneapeat)
+
+[![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Back to top](https://img.shields.io/badge/Back-to%20top-9ca3af)](#repo)
