@@ -243,3 +243,10 @@ The reply hand is [Dancing Script](https://github.com/googlefonts/DancingScript)
 MIT for everything in this repository (see `LICENSE`). The vendor libraries it
 interposes (`libqsgepaper.so`, Qt) are **not** included and must come from
 your own device/SDK.
+
+
+## 🐳 Docker
+Images are built automatically by GitHub Actions.
+Pin tag to avoid unexpected breaking updates.
+## 📄 License
+MIT
