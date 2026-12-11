@@ -263,3 +263,12 @@ If this project helps you, please give it a ⭐ — it means a lot!
 
 [![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Back to top](https://img.shields.io/badge/Back-to%20top-9ca3af)](#repo)
+
+
+## 🔐 API Note
+You are responsible for your API keys and quota.
+Do not commit secrets to code.
+## 🤝 Contributing
+Add examples for new API endpoints.
+## 📄 License
+MIT
